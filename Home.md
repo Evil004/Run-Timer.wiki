@@ -1,15 +1,15 @@
 
 ![Youtube Frame Timer Logo Banner](https://github.com/Evil004/FrameTimerExtension/assets/138996612/a73e7fa3-4ef3-45bc-a1b1-30b5395a9778)
 
-1. [[What is Youtube Frame Timer?|## What is Youtube Frame Timer?]]
-2. [[What is the use of Youtube Frame Timer?|## What is the use of Youtube Frame Timer?]]
+1. [What is Youtube Frame Timer?](#What)
+2. [What is the use of Youtube Frame Timer?](#Use)
 ***
-## What is Youtube Frame Timer?
+## What is Youtube Frame Timer? <a name="What"></a>
 **Youtube Frame Timer** is a tool for moderators who need to retime Speedruns. This tool is optimized to readjust the timing in a simple and efficient manner.
 At this time, we provide a [Chrome Extension](Chromeextension) and a [Firefox Addon](firefoxaddon).
 
 ***
-## How to Use
+## How to Use <a name="Use"></a>
 To start, click on the Chronometer in the **Extensions Menu**, This, will open a pop-up with a bunch of text and buttons.
 First, place the Framerate, or click the `Get Framerate` Button, Once you have the Framerate you can select get a frame of the video by clicking on the `Get Frame` Button. This Frame, will appear on the `Frame` text box replacing the `0.0`.
 After that, you can set the frame you took as Start frame or End frame in the current Instance.
