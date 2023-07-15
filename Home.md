@@ -6,6 +6,8 @@
 3. [What is the problem Youtube Frame Timer tries to fix?](#Problem)
 
 - Download
+ - Chrome (link to Chrome Extension)
+ - Firefox (link to Firefox Addon)
 
 ***
 ## What is Youtube Frame Timer? <a name="What"></a>
