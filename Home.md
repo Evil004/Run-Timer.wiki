@@ -5,7 +5,7 @@
 2. [What is the use of Youtube Frame Timer?](#Use)
 3. [What is the problem Youtube Frame Timer tries to fix?](#Problem)
 
-- Download
+### - Download
  - Chrome (link to Chrome Extension)
  - Firefox (link to Firefox Addon)
 
