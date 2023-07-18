@@ -1,7 +1,7 @@
 
 ![Youtube Frame Timer Logo Banner](https://github.com/Evil004/FrameTimerExtension/assets/138996612/a73e7fa3-4ef3-45bc-a1b1-30b5395a9778)
 
-### You might be interested in: [How To Use](How To Use)
+### You might be interested in: [How To Use](How-to-Use)
 1. [What is Youtube Frame Timer?](#What)
 2. [What is the use of Youtube Frame Timer?](#Use)
 3. [What is the problem Youtube Frame Timer tries to fix?](#Problem)
