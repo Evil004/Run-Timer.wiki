@@ -1,5 +1,5 @@
 
-![Youtube Run-Timer Logo Banner](https://github.com/Evil004/FrameTimerExtension/assets/138996612/a73e7fa3-4ef3-45bc-a1b1-30b5395a9778)
+![Youtube_Run-Timer_Banner](https://github.com/Evil004/Youtube-Run-Timer/assets/55814286/6ca7a15b-a01a-4da4-bca2-590bdf5e44a4)
 
 ### You might be interested in: [How To Use](How-to-Use)
 1. [What is Youtube Run-Timer?](#What)
