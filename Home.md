@@ -7,7 +7,7 @@
 
 ### Download
 - [Chrome Extension](https://chrome.google.com/webstore/detail/youtube-run-timer/gcdiionngbcoanblolafbnhkfpmoagnj?)
-- [Firefox Addon](firefoxaddon)
+- [Firefox Addon]() (Coming Soon)
 
 ***
 
