@@ -13,7 +13,7 @@
 
 ## What is Youtube Run-Timer? <a name="What"></a>
 **Youtube Run-Timer** is a tool for moderators who need to retime Speedruns. This tool is optimized to readjust the timing in a simple and efficient manner.
-At this time, we provide a [Chrome Extension](https://chrome.google.com/webstore/detail/youtube-run-timer/gcdiionngbcoanblolafbnhkfpmoagnj?) and a [Firefox Addon]() (Coming Soon).
+At this time, we provide a [Chrome Extension](https://chrome.google.com/webstore/detail/youtube-run-timer/gcdiionngbcoanblolafbnhkfpmoagnj?) and a [Firefox Addon](https://addons.mozilla.org/es/firefox/addon/youtube-run-timer/).
 
 ***
 
