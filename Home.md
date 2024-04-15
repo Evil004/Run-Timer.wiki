@@ -17,10 +17,10 @@ At this time, we provide a [Chrome Extension](https://chrome.google.com/webstore
 
 ***
 
-## What is the use of Youtube Run-Timer? <a name="Use"></a>
-**Youtube Run-Timer** is used for retiming purposes for moderators in an easy and convenient way, which makes retiming with pauses really efficient.
+## What is the use of Run-Timer? <a name="Use"></a>
+**Run-Timer** is used for retiming purposes for moderators in an easy and convenient way, which makes retiming with pauses really efficient.
 
 ***
 
-## What is the problem Youtube Run-Timer tries to fix? <a name="Problem"></a>
-**Youtube Run-Timer** tries to solve the problem of wrong retiming when adding up times while fixing the wrong framerate, making it much easier to work with.
+## What is the problem Run-Timer tries to fix? <a name="Problem"></a>
+**Run-Timer** tries to solve the problem of wrong retiming when adding up times while fixing the wrong framerate, making it much easier to work with.
